@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Untuk Sayangku Lulu Iklimatul Hasanah 🥺💖</title>
+    <!-- Tailwind CSS untuk tata letak dan desain responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Canvas Confetti untuk efek perayaan meriah -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Fredoka untuk kesan ramah dan jenaka -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow: hidden; /* Mencegah scrollbar saat tombol kabur ke pinggir layar */
+            overscroll-behavior: none; /* Mencegah pull-to-refresh di browser HP */
+            touch-action: manipulation;
+        }
+        
+        h1, .font-playful {
+            font-family: 'Fredoka', sans-serif;
+        }
+
+        /* Animasi mengambang halus untuk ilustrasi karakter */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(2deg); }
+        }
+        .animate-float {
+            animation: float 3.5s ease-in-out infinite;
+        }
+
+        /* Animasi denyut lembut pada tombol utama */
+        @keyframes pulse-soft {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.04); }
+        }
+        .animate-pulse-soft {
+            animation: pulse-soft 2s infinite;
+        }
+
+        /* Transisi mulus saat tombol "Tidak" berpindah posisi */
+        #btn-no {
+            transition: left 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), 
+                        top 0.22s cubic-bezier(0.34, 1.56, 0.64, 1),
+                        transform 0.2s ease,
+                        background-color 0.2s ease;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-tap-highlight-color: transparent;
+            touch-action: none;
+        }
+
+        /* Animasi partikel hati berjatuhan di latar belakang */
+        .floating-heart {
+            position: fixed;
+            pointer-events: none;
+            z-index: 40;
+            animation: fall linear forwards;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10vh) rotate(0deg) scale(0.8);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(110vh) rotate(360deg) scale(1.2);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-rose-100 via-pink-50 to-amber-50 min-h-screen w-screen flex items-center justify-center p-4 relative select-none">
+
+    <!-- Dekorasi Latar Belakang Abstrak -->
+    <div class="fixed top-10 left-10 w-40 h-40 bg-pink-300/30 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="fixed bottom-10 right-10 w-56 h-56 bg-rose-300/30 rounded-full blur-3xl pointer-events-none"></div>
+
+    <!-- Kartu Utama Permintaan Maaf -->
+    <main id="main-card" class="bg-white/85 backdrop-blur-md border border-white/60 shadow-2xl shadow-rose-200/50 rounded-3xl p-6 sm:p-10 max-w-md w-full text-center relative z-10 transition-all duration-500">
+        
+        <!-- TAMPILAN 1: PERTANYAAN PERMINTAAN MAAF -->
+        <div id="question-view" class="space-y-5 sm:space-y-6">
+            <!-- Ilustrasi SVG Karakter Cowok Memohon dengan Mata Puppy Eyes & Hati -->
+            <div class="relative mx-auto w-40 h-40 sm:w-44 sm:h-44 flex items-center justify-center animate-float">
+                <svg viewBox="0 0 220 220" class="w-full h-full drop-shadow-md">
+                    <!-- Rambut Belakang Cowok -->
+                    <path d="M 48 95 C 42 45, 178 45, 172 95 C 175 115, 165 125, 160 120 L 60 120 C 55 125, 45 115, 48 95 Z" fill="#1E293B"/>
+                    
+                    <!-- Telinga Kiri & Kanan -->
+                    <circle cx="54" cy="108" r="11" fill="#FDBA74" stroke="#EA580C" stroke-width="3"/>
+                    <circle cx="166" cy="108" r="11" fill="#FDBA74" stroke="#EA580C" stroke-width="3"/>
+
+                    <!-- Baju / Hoodie Cowok -->
+                    <path d="M 55 198 C 55 162, 165 162, 165 198 Z" fill="#3B82F6" stroke="#1D4ED8" stroke-width="3.5" stroke-linejoin="round"/>
+                    <!-- Tali Hoodie -->
+                    <line x1="94" y1="168" x2="94" y2="188" stroke="#EFF6FF" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="126" y1="168" x2="126" y2="188" stroke="#EFF6FF" stroke-width="3" stroke-linecap="round"/>
+
+                    <!-- Leher -->
+                    <rect x="96" y="148" width="28" height="22" rx="8" fill="#FED7AA"/>
+
+                    <!-- Wajah Cowok -->
+                    <rect x="58" y="62" width="104" height="96" rx="46" fill="#FED7AA" stroke="#F97316" stroke-width="3.5"/>
+
+                    <!-- Poni Rambut Cowok Ganteng/Imut -->
+                    <path d="M 54 92 C 52 50, 95 34, 122 42 C 148 36, 172 56, 166 94 C 156 76, 144 72, 134 84 C 122 68, 104 70, 92 86 C 78 72, 64 76, 54 92 Z" fill="#1E293B"/>
+                    <!-- Jambul Kecil -->
+                    <path d="M 108 40 Q 116 24 128 36" fill="none" stroke="#1E293B" stroke-width="6" stroke-linecap="round"/>
+
+                    <!-- Alis Sedih / Memohon -->
+                    <path d="M 72 90 Q 84 82 94 88" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/>
+                    <path d="M 148 90 Q 136 82 126 88" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/>
+
+                    <!-- Mata Besar Berbinar (Puppy Eyes) -->
+                    <circle cx="84" cy="106" r="12" fill="#0F172A"/>
+                    <circle cx="80" cy="101" r="4.5" fill="#FFFFFF"/>
+                    <circle cx="88" cy="109" r="2" fill="#FFFFFF"/>
+
+                    <circle cx="136" cy="106" r="12" fill="#0F172A"/>
+                    <circle cx="132" cy="101" r="4.5" fill="#FFFFFF"/>
+                    <circle cx="140" cy="109" r="2" fill="#FFFFFF"/>
+
+                    <!-- Pipi Merona -->
+                    <ellipse cx="70" cy="121" rx="9" ry="5" fill="#FB7185" opacity="0.75"/>
+                    <ellipse cx="150" cy="121" rx="9" ry="5" fill="#FB7185" opacity="0.75"/>
+
+                    <!-- Mulut Cemberut Lucu Memohon -->
+                    <path d="M 101 132 Q 110 125 119 132" fill="none" stroke="#9A3412" stroke-width="3.5" stroke-linecap="round"/>
+
+                    <!-- Tangan Memegang Hati di Dada -->
+                    <path d="M 110 156 C 110 144, 90 144, 90 158 C 90 172, 110 184, 110 184 C 110 184, 130 172, 130 158 C 130 144, 110 144, 110 156 Z" fill="#F43F5E" stroke="#BE123C" stroke-width="2.5"/>
+                    <circle cx="88" cy="168" r="10" fill="#FED7AA" stroke="#F97316" stroke-width="3"/>
+                    <circle cx="132" cy="168" r="10" fill="#FED7AA" stroke="#F97316" stroke-width="3"/>
+                </svg>
+            </div>
+
+            <!-- Teks Permintaan Maaf Khusus -->
+            <div class="space-y-2.5">
+                <span class="inline-block px-3.5 py-1 bg-rose-100 text-rose-600 text-xs font-bold rounded-full tracking-wide">
+                    💌 KHUSUS BUAT KAMU
+                </span>
+                <h1 class="text-xl sm:text-2xl font-bold text-slate-800 leading-snug px-1">
+                    Sayangku Lulu Iklimatul Hasanah, maafkan aku ya, kalau aku ada salah 🥺🙏
+                </h1>
+                <p id="sub-message" class="text-slate-600 text-xs sm:text-sm leading-relaxed px-2">
+                    Aku beneran nyesel dan nggak bermaksud bikin kamu kesel. Jangan marah lagi ya sayang 💖
+                </p>
+            </div>
+
+            <!-- Container Tombol Interaktif -->
+            <div id="button-area" class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3.5 min-h-[116px] sm:min-h-[76px]">
+                <!-- Tombol Memaafkan (Selalu Bisa Diklik & Makin Besar) -->
+                <button id="btn-yes" onclick="handleForgive()" 
+                    class="w-full sm:w-auto px-7 py-3.5 bg-gradient-to-r from-rose-500 to-pink-500 hover:from-rose-600 hover:to-pink-600 text-white font-bold rounded-2xl shadow-lg shadow-rose-300/60 active:scale-95 transition-all duration-200 text-base sm:text-lg cursor-pointer animate-pulse-soft z-20">
+                    Iya, Dimaafkan 💖
+                </button>
+
+                <!-- Tombol Tidak (Akan Kabur Terus Saat Disentuh/Hover) -->
+                <button id="btn-no" 
+                    class="w-full sm:w-auto px-6 py-3.5 bg-slate-100 hover:bg-slate-200 text-slate-600 font-semibold rounded-2xl border border-slate-200 shadow-sm text-sm sm:text-base cursor-pointer z-30">
+                    Nggak Mau 😤
+                </button>
+            </div>
+            
+            <!-- Penghitung Usaha Menolak (Muncul setelah mencoba klik Tidak) -->
+            <p id="dodge-counter" class="text-xs text-rose-500 font-medium opacity-0 transition-opacity duration-300">
+                Tombol "Nggak Mau" sudah menghindar 0 kali 😜
+            </p>
+        </div>
+
+        <!-- TAMPILAN 2: PERAYAAN SETELAH DIMAAFKAN (Tersembunyi Awalnya) -->
+        <div id="celebration-view" class="hidden space-y-5 py-3">
+            <!-- Ilustrasi SVG Karakter Cowok Sangat Bahagia Dikelilingi Hati -->
+            <div class="relative mx-auto w-40 h-40 sm:w-44 sm:h-44 flex items-center justify-center animate-bounce">
+                <svg viewBox="0 0 220 220" class="w-full h-full drop-shadow-md">
+                    <!-- Hati Melayang di Kiri & Kanan -->
+                    <path d="M 34 56 C 34 48, 22 48, 22 57 C 22 66, 34 74, 34 74 C 34 74, 46 66, 46 57 C 46 48, 34 48, 34 56 Z" fill="#F43F5E"/>
+                    <path d="M 186 50 C 186 42, 174 42, 174 51 C 174 60, 186 68, 186 68 C 186 68, 198 60, 198 51 C 198 42, 186 42, 186 50 Z" fill="#EC4899"/>
+                    <path d="M 110 18 C 110 11, 100 11, 100 19 C 100 26, 110 33, 110 33 C 110 33, 120 26, 120 19 C 120 11, 110 11, 110 18 Z" fill="#FB7185"/>
+
+                    <!-- Rambut Belakang Cowok -->
+                    <path d="M 48 95 C 42 45, 178 45, 172 95 C 175 115, 165 125, 160 120 L 60 120 C 55 125, 45 115, 48 95 Z" fill="#1E293B"/>
+                    
+                    <!-- Telinga -->
+                    <circle cx="54" cy="108" r="11" fill="#FDBA74" stroke="#EA580C" stroke-width="3"/>
+                    <circle cx="166" cy="108" r="11" fill="#FDBA74" stroke="#EA580C" stroke-width="3"/>
+
+                    <!-- Baju / Hoodie Cowok -->
+                    <path d="M 55 198 C 55 162, 165 162, 165 198 Z" fill="#3B82F6" stroke="#1D4ED8" stroke-width="3.5" stroke-linejoin="round"/>
+                    <line x1="94" y1="168" x2="94" y2="188" stroke="#EFF6FF" stroke-width="3" stroke-linecap="round"/>
+                    <line x1="126" y1="168" x2="126" y2="188" stroke="#EFF6FF" stroke-width="3" stroke-linecap="round"/>
+
+                    <!-- Leher -->
+                    <rect x="96" y="148" width="28" height="22" rx="8" fill="#FED7AA"/>
+
+                    <!-- Wajah Cowok -->
+                    <rect x="58" y="62" width="104" height="96" rx="46" fill="#FED7AA" stroke="#F97316" stroke-width="3.5"/>
+
+                    <!-- Poni Rambut -->
+                    <path d="M 54 92 C 52 50, 95 34, 122 42 C 148 36, 172 56, 166 94 C 156 76, 144 72, 134 84 C 122 68, 104 70, 92 86 C 78 72, 64 76, 54 92 Z" fill="#1E293B"/>
+                    <path d="M 108 40 Q 116 24 128 36" fill="none" stroke="#1E293B" stroke-width="6" stroke-linecap="round"/>
+
+                    <!-- Alis Bahagia -->
+                    <path d="M 72 86 Q 84 78 94 86" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/>
+                    <path d="M 148 86 Q 136 78 126 86" fill="none" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/>
+
+                    <!-- Mata Berbinar Bahagia (^ ^) -->
+                    <path d="M 72 106 Q 84 90 96 106" fill="none" stroke="#0F172A" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M 124 106 Q 136 90 148 106" fill="none" stroke="#0F172A" stroke-width="4.5" stroke-linecap="round"/>
+
+                    <!-- Pipi Merona Cerah -->
+                    <ellipse cx="68" cy="118" rx="11" ry="6" fill="#FB7185" opacity="0.85"/>
+                    <ellipse cx="152" cy="118" rx="11" ry="6" fill="#FB7185" opacity="0.85"/>
+
+                    <!-- Senyum Lebar Bahagia -->
+                    <path d="M 92 122 Q 110 146 128 122 Z" fill="#F43F5E" stroke="#9A3412" stroke-width="3" stroke-linejoin="round"/>
+                </svg>
+            </div>
+
+            <div class="space-y-3">
+                <div class="inline-flex items-center gap-1.5 px-4 py-1.5 bg-emerald-100 text-emerald-700 text-xs font-bold rounded-full">
+                    <span>🎉</span> YEAY! RESMI DIMAAFKAN! <span>🎉</span>
+                </div>
+                <h2 class="font-playful text-xl sm:text-2xl font-bold text-slate-800 leading-snug">
+                    Yeay! Makasih banyak sayangku Lulu Iklimatul Hasanah! Janji nggak ulangin lagi ❤️✨
+                </h2>
+                <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                    Kamu memang paling baik, paling cantik, dan paling penyabar sedunia! Sayang kamu banyak-banyak 💕
+                </p>
+            </div>
+
+            <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-center">
+                <button onclick="triggerCelebrationEffects()" 
+                    class="px-6 py-3 bg-rose-500 hover:bg-rose-600 text-white font-semibold rounded-2xl shadow-md shadow-rose-200 active:scale-95 transition-all cursor-pointer text-sm">
+                    Tabur Cinta Lagi 💕
+                </button>
+                <button onclick="resetApp()" 
+                    class="px-6 py-3 bg-slate-100 hover:bg-slate-200 text-slate-600 font-semibold rounded-2xl active:scale-95 transition-all cursor-pointer text-sm">
+                    Ulangi Dari Awal ↺
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Referensi Elemen DOM
+        const btnNo = document.getElementById('btn-no');
+        const btnYes = document.getElementById('btn-yes');
+        const subMessage = document.getElementById('sub-message');
+        const dodgeCounter = document.getElementById('dodge-counter');
+        const questionView = document.getElementById('question-view');
+        const celebrationView = document.getElementById('celebration-view');
+
+        // Daftar teks jenaka yang berubah setiap kali tombol "Tidak" menghindari pengguna
+        const funnyTexts = [
+            "Eits nggak kena! 😜",
+            "Jangan gitu dong sayang 🥺",
+            "Masa nggak dimaafin?",
+            "Tombolnya lagi rusak wkwk 🛠️",
+            "Coba klik yang pink aja 💖",
+            "Wlee, meleset terus! 🏃‍♂️💨",
+            "Jangan galak-galak dong 😭",
+            "Aku traktir jajan deh sayang! 🧋",
+            "Nggak bisa diklik hehe 😆",
+            "Udah, maafin aku yaa Lulu~ 🙏",
+            "Kecepatan tanganmu kurang! ⚡",
+            "Hampir kena, dikit lagi! 🤏"
+        ];
+
+        // Daftar pesan pendukung yang makin memohon
+        const pleadingSubMessages = [
+            "Ayolah sayangku Lulu, masa sama aku tega sih? 🥺👉👈",
+            "Aku janji bakal nurut dan nggak bikin kamu kesel lagi!",
+            "Tombol 'Nggak Mau' udah sepakat sama aku buat kabur 😂",
+            "Klik tombol 'Iya, Dimaafkan' aja ya sayang, plisss~ ✨"
+        ];
+
+        let dodgeCount = 0;
+        let isEscaping = false;
+        let yesScale = 1;
+
+        /**
+         * Fungsi untuk memindahkan tombol "Nggak Mau" ke koordinat acak yang aman di dalam layar HP maupun desktop
+         */
+        function moveNoButton(event) {
+            // Mencegah aksi klik atau scroll default pada perangkat sentuh
+            if (event) {
+                event.preventDefault();
+                event.stopPropagation();
+            }
+
+            dodgeCount++;
+
+            // Pada saat pertama kali kabur, pindahkan tombol ke body dengan posisi fixed
+            // agar bebas bergerak di seluruh area viewport HP tanpa terpotong kartu
+            if (!isEscaping) {
+                const rect = btnNo.getBoundingClientRect();
+                btnNo.style.width = 'auto';
+                btnNo.style.minWidth = '155px';
+                btnNo.style.position = 'fixed';
+                btnNo.style.left = `${rect.left}px`;
+                btnNo.style.top = `${rect.top}px`;
+                btnNo.style.margin = '0';
+                document.body.appendChild(btnNo);
+                isEscaping = true;
+            }
+
+            // Ganti teks tombol secara acak (dipastikan berbeda dari teks sebelumnya)
+            const currentText = btnNo.innerText;
+            let nextText = currentText;
+            while (nextText === currentText) {
+                nextText = funnyTexts[Math.floor(Math.random() * funnyTexts.length)];
+            }
+            btnNo.innerText = nextText;
+
+            // Ubah warna tombol sedikit agar terlihat panik/jenaka
+            btnNo.classList.remove('bg-slate-100', 'text-slate-600');
+            btnNo.classList.add('bg-amber-100', 'text-amber-800', 'border-amber-300', 'shadow-md');
+
+            // Gunakan visualViewport agar akurat di browser HP (memperhitungkan address bar)
+            const viewportWidth = window.visualViewport ? window.visualViewport.width : window.innerWidth;
+            const viewportHeight = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+
+            // Hitung batas layar yang aman (dengan padding 16px dari tepi layar HP)
+            const padding = 16;
+            const btnWidth = btnNo.offsetWidth;
+            const btnHeight = btnNo.offsetHeight;
+            const maxX = Math.max(padding, viewportWidth - btnWidth - padding);
+            const maxY = Math.max(padding, viewportHeight - btnHeight - padding);
+
+            // Dapatkan posisi tombol "Iya" agar tombol "Tidak" tidak menutupi tombol "Iya"
+            const yesRect = btnYes.getBoundingClientRect();
+            let randomX, randomY;
+            let attempts = 0;
+
+            do {
+                randomX = Math.floor(Math.random() * (maxX - padding + 1)) + padding;
+                randomY = Math.floor(Math.random() * (maxY - padding + 1)) + padding;
+                attempts++;
+                
+                // Cek tabrakan (overlap) dengan tombol "Iya"
+                const overlapX = randomX < yesRect.right + 16 && randomX + btnWidth > yesRect.left - 16;
+                const overlapY = randomY < yesRect.bottom + 16 && randomY + btnHeight > yesRect.top - 16;
+                
+                if (!overlapX || !overlapY) break;
+            } while (attempts < 20);
+
+            // Terapkan koordinat baru beserta sedikit rotasi acak yang lucu
+            const randomRotate = Math.floor(Math.random() * 17) - 8; // -8deg sampai +8deg
+            btnNo.style.left = `${randomX}px`;
+            btnNo.style.top = `${randomY}px`;
+            btnNo.style.transform = `rotate(${randomRotate}deg)`;
+
+            // Perbesar tombol "Iya, Dimaafkan" sedikit demi sedikit (maksimal 1.25x agar tetap muat di HP)
+            if (yesScale < 1.25) {
+                yesScale += 0.035;
+                btnYes.style.transform = `scale(${yesScale})`;
+            }
+
+            // Tampilkan penghitung berapa kali tombol berhasil menghindar
+            dodgeCounter.style.opacity = '1';
+            dodgeCounter.innerText = `Tombol "Nggak Mau" sudah menghindar ${dodgeCount} kali 😜`;
+
+            // Perbarui sub-pesan setiap 3 kali percobaan
+            if (dodgeCount % 3 === 0) {
+                const msgIndex = Math.min(Math.floor(dodgeCount / 3) - 1, pleadingSubMessages.length - 1);
+                subMessage.innerText = pleadingSubMessages[msgIndex];
+            }
+        }
+
+        // Pasang event listener lengkap untuk Desktop (mouseover) dan Mobile (touchstart)
+        btnNo.addEventListener('mouseover', moveNoButton);
+        btnNo.addEventListener('touchstart', moveNoButton, { passive: false });
+        btnNo.addEventListener('click', moveNoButton);
+
+        // Pastikan tombol "Tidak" tetap berada di dalam layar jika ukuran window/rotasi HP berubah
+        window.addEventListener('resize', () => {
+            if (isEscaping && btnNo.style.display !== 'none') {
+                const viewportWidth = window.visualViewport ? window.visualViewport.width : window.innerWidth;
+                const viewportHeight = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+                const padding = 16;
+                const maxX = Math.max(padding, viewportWidth - btnNo.offsetWidth - padding);
+                const maxY = Math.max(padding, viewportHeight - btnNo.offsetHeight - padding);
+                const currentLeft = parseFloat(btnNo.style.left) || padding;
+                const currentTop = parseFloat(btnNo.style.top) || padding;
+
+                btnNo.style.left = `${Math.min(currentLeft, maxX)}px`;
+                btnNo.style.top = `${Math.min(currentTop, maxY)}px`;
+            }
+        });
+
+        /**
+         * Fungsi saat pengguna akhirnya menekan tombol "Iya, Dimaafkan"
+         */
+        function handleForgive() {
+            // Sembunyikan tombol "Nggak Mau" yang berkeliaran
+            btnNo.style.display = 'none';
+
+            // Transisi tampilan dari pertanyaan ke perayaan
+            questionView.classList.add('hidden');
+            celebrationView.classList.remove('hidden');
+
+            // Jalankan efek konfeti dan hujan hati
+            triggerCelebrationEffects();
+        }
+
+        /**
+         * Efek perayaan: Ledakan konfeti warna-warni + Hujan Emoji Hati
+         */
+        function triggerCelebrationEffects() {
+            // 1. Konfeti dari kiri dan kanan menggunakan library canvas-confetti
+            if (typeof confetti === 'function') {
+                const colors = ['#f43f5e', '#ec4899', '#fb7185', '#fbbf24', '#34d399'];
+                
+                confetti({
+                    particleCount: 80,
+                    spread: 70,
+                    origin: { y: 0.6 },
+                    colors: colors
+                });
+
+                setTimeout(() => {
+                    confetti({
+                        particleCount: 50,
+                        angle: 60,
+                        spread: 55,
+                        origin: { x: 0 },
+                        colors: colors
+                    });
+                    confetti({
+                        particleCount: 50,
+                        angle: 120,
+                        spread: 55,
+                        origin: { x: 1 },
+                        colors: colors
+                    });
+                }, 250);
+            }
+
+            // 2. Hujan partikel hati & bunga berjatuhan
+            const emojis = ['❤️', '💖', '💕', '🥰', '🌸', '✨', '🫶'];
+            for (let i = 0; i < 28; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.classList.add('floating-heart');
+                    heart.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+                    
+                    // Posisi horizontal & ukuran acak
+                    heart.style.left = `${Math.random() * 95}vw`;
+                    heart.style.fontSize = `${Math.floor(Math.random() * 18) + 18}px`;
+                    
+                    // Kecepatan jatuh acak antara 2.5s - 4.5s
+                    const duration = (Math.random() * 2 + 2.5).toFixed(2);
+                    heart.style.animationDuration = `${duration}s`;
+                    
+                    document.body.appendChild(heart);
+
+                    // Hapus elemen setelah animasi selesai agar memori tetap bersih
+                    setTimeout(() => {
+                        heart.remove();
+                    }, duration * 1000);
+                }, i * 90);
+            }
+        }
+
+        /**
+         * Mengembalikan halaman ke kondisi awal jika pengguna ingin mengulanginya
+         */
+        function resetApp() {
+            dodgeCount = 0;
+            isEscaping = false;
+            yesScale = 1;
+
+            // Kembalikan tombol "Nggak Mau" ke dalam container semula
+            const buttonArea = document.getElementById('button-area');
+            btnNo.style.position = '';
+            btnNo.style.left = '';
+            btnNo.style.top = '';
+            btnNo.style.width = '';
+            btnNo.style.minWidth = '';
+            btnNo.style.margin = '';
+            btnNo.style.transform = '';
+            btnNo.style.display = '';
+            btnNo.innerText = 'Nggak Mau 😤';
+            btnNo.className = 'w-full sm:w-auto px-6 py-3.5 bg-slate-100 hover:bg-slate-200 text-slate-600 font-semibold rounded-2xl border border-slate-200 shadow-sm text-sm sm:text-base cursor-pointer z-30';
+            buttonArea.appendChild(btnNo);
+
+            // Reset tombol "Iya" & teks
+            btnYes.style.transform = 'scale(1)';
+            subMessage.innerText = 'Aku beneran nyesel dan nggak bermaksud bikin kamu kesel. Jangan marah lagi ya sayang 💖';
+            dodgeCounter.style.opacity = '0';
+
+            // Tampilkan kembali kartu pertanyaan
+            celebrationView.classList.add('hidden');
+            questionView.classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
